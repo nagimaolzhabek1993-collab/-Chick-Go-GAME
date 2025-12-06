@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Chick & Go – Ойынға қатысу</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fff7e6;
+        text-align: center;
+        padding: 40px;
+    }
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 20px;
+        width: 350px;
+        margin: auto;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    h1 {
+        color: #ff8c00;
+        margin-bottom: 10px;
+    }
+    #number {
+        font-size: 42px;
+        font-weight: bold;
+        color: #ff5500;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Chick & Go Ойыны</h1>
+    <p>Сканерлегеніңіз үшін рақмет!<br>Сіздің ойын нөміріңіз:</p>
+
+    <div id="number"></div>
+</div>
+
+<script>
+    function generateNumber() {
+        const random = Math.floor(100000 + Math.random() * 900000);
+        return "CG-" + random;
+    }
+
+    document.getElementById("number").innerText = generateNumber();
+</script>
+
+</body>
+</html>
